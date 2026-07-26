@@ -1,0 +1,4 @@
+baseURL = 'https://slowmotiooon.github.io'
+locale = 'zh-cn'
+title = "slowmotiooon's blog"
+theme = 'PaperMod'
